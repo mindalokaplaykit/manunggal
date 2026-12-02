@@ -16,7 +16,7 @@ const EN_QUESTIONS = [
  ['Solve problems','See possibilities','Generate ideas','Interpret'],
  ['Doing','Feeling','Thinking','Experimenting']
 ];
-// The original mixed-language target words are intentionally unchanged.
+// Mixed-language targets, updated for v4.4.
 const EN_WORDS = {
  TRUST:'The foundation of confidence in another person within a relationship.',
  ACCOUNTABILITY:'Willingness to take responsibility for actions, decisions, and outcomes.',
@@ -28,14 +28,14 @@ const EN_WORDS = {
  MANUNGGAL:'The coming together of different elements into one whole.',
  BERSAMA:'Doing something with other people.',
  TUJUAN:'Something one seeks to achieve through effort.',
- PERCAYA:'To believe that someone can be relied upon.',
- PEDULI:'To show concern for the circumstances and needs of others.',
+ INTEGRITAS:'Consistency between values, words, and actions.',
+ ADAPTIF:'Being able to adjust to changing situations and needs.',
  INISIATIF:'Taking action without waiting to be asked.',
  KOLABORASI:'The process of working with others to create something.',
  KONTRIBUSI:'An input of effort, thought, or action towards an outcome.',
  KOMUNIKASI:'The process of exchanging information to build understanding.',
  TARGET:'A specific, measurable result one aims to achieve.',
- SELARAS:'A state in which different actions and directions are in agreement.',
+ FOKUS:'Directing attention and energy towards what matters most.',
  TUMBUH:'To develop towards a better condition.',
  SINERGI:'The combination of different strengths to produce greater benefits.'
 };

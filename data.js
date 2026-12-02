@@ -119,34 +119,33 @@ const DATA = {
     "MANUNGGAL": "Menyatunya berbagai unsur menjadi satu kesatuan.",
     "BERSAMA": "Melakukan sesuatu dengan orang lain.",
     "TUJUAN": "Sesuatu yang ingin dicapai melalui suatu usaha.",
-    "PERCAYA": "Meyakini bahwa seseorang dapat diandalkan.",
-    "PEDULI": "Memberikan perhatian terhadap keadaan dan kebutuhan orang lain.",
+    "INTEGRITAS": "Keselarasan antara nilai, perkataan, dan tindakan.",
+    "ADAPTIF": "Mampu menyesuaikan diri dengan perubahan situasi dan kebutuhan.",
     "INISIATIF": "Bertindak tanpa harus menunggu diminta.",
     "KOLABORASI": "Proses bekerja dengan orang lain untuk menghasilkan sesuatu.",
     "KONTRIBUSI": "Sumbangan tenaga, pemikiran, atau tindakan bagi suatu hasil.",
     "KOMUNIKASI": "Proses menyampaikan dan menerima informasi untuk membangun pemahaman.",
     "TARGET": "Sasaran spesifik dan terukur yang ingin dicapai.",
-    "SELARAS": "Keadaan ketika berbagai tindakan dan arah saling bersesuaian.",
+    "FOKUS": "Memusatkan perhatian dan energi pada hal yang menjadi prioritas.",
     "TUMBUH": "Mengalami perkembangan menuju kondisi yang lebih baik.",
     "SINERGI": "Perpaduan berbagai kekuatan yang menghasilkan manfaat lebih besar."
   },
   "board": [
-    "ICNKONTRIBUSIJAN",
-    "SGSFITAISINIECBF",
-    "IGROWTHESSBMCCEM",
-    "BLGEVCDAPVBOOQRA",
-    "XJOHNKKBUPURPOSE",
-    "QCOMMITMENTGMWAT",
-    "VWAWNOSSTUJUANMJ",
-    "NGCUTPAATOPKDEAF",
-    "BIMTVYBCRHTSURTW",
-    "SOSEAINAVOYABSYM",
-    "KANCLRJGRGBJUHTV",
-    "IPRILAGGNUNAMIYP",
-    "PETADWZEUFSELPUU",
-    "PYDELNESTTJJXOKP",
-    "XILUDEPUUOTSRHKG",
-    "UMHLGWSATUMBUHVO"
+    "CMANUNGGALRESSA",
+    "GRZODOWNERSHIPC",
+    "JAGROWTHTRUSTAC",
+    "VTITUJUANLNCSBO",
+    "KCOMMITMENTANKU",
+    "BOIGRENISETZIKN",
+    "IKLMWQAGSIESTOT",
+    "BNVARZUDRIULEMA",
+    "ETIQBSNGABNEAUB",
+    "RTTSSOEPIPSMMNI",
+    "SAUIITRRQOTVLIL",
+    "ARMVNATAPOMIVKI",
+    "MGBIXNTRSUKOFAT",
+    "AEUEOKUIUIVXQSY",
+    "VTHKIPMNFPGECIO"
   ],
   "paths": {
     "ACCOUNTABILITY": [
@@ -156,206 +155,76 @@ const DATA = {
       ],
       [
         1,
-        13
+        14
       ],
       [
         2,
-        12
+        14
       ],
       [
         3,
-        11
+        14
       ],
       [
         4,
-        10
+        14
       ],
       [
         5,
-        9
+        14
       ],
       [
         6,
-        8
+        14
       ],
       [
         7,
-        7
+        14
       ],
       [
         8,
-        6
+        14
       ],
       [
         9,
-        5
+        14
       ],
       [
         10,
-        4
+        14
       ],
       [
         11,
-        3
+        14
       ],
       [
         12,
-        2
-      ],
-      [
-        13,
-        1
-      ]
-    ],
-    "COMMITMENT": [
-      [
-        5,
-        1
-      ],
-      [
-        5,
-        2
-      ],
-      [
-        5,
-        3
-      ],
-      [
-        5,
-        4
-      ],
-      [
-        5,
-        5
-      ],
-      [
-        5,
-        6
-      ],
-      [
-        5,
-        7
-      ],
-      [
-        5,
-        8
-      ],
-      [
-        5,
-        9
-      ],
-      [
-        5,
-        10
-      ]
-    ],
-    "KOLABORASI": [
-      [
-        14,
         14
       ],
       [
         13,
-        13
-      ],
-      [
-        12,
-        12
-      ],
-      [
-        11,
-        11
-      ],
-      [
-        10,
-        10
-      ],
-      [
-        9,
-        9
-      ],
-      [
-        8,
-        8
-      ],
-      [
-        7,
-        7
-      ],
-      [
-        6,
-        6
-      ],
-      [
-        5,
-        5
+        14
       ]
     ],
-    "KONTRIBUSI": [
+    "COMMITMENT": [
       [
-        0,
-        3
-      ],
-      [
-        0,
-        4
-      ],
-      [
-        0,
-        5
-      ],
-      [
-        0,
-        6
-      ],
-      [
-        0,
-        7
-      ],
-      [
-        0,
-        8
-      ],
-      [
-        0,
-        9
-      ],
-      [
-        0,
-        10
-      ],
-      [
-        0,
-        11
-      ],
-      [
-        0,
-        12
-      ]
-    ],
-    "KOMUNIKASI": [
-      [
-        10,
-        0
-      ],
-      [
-        9,
+        4,
         1
       ],
       [
-        8,
+        4,
         2
       ],
       [
-        7,
+        4,
         3
       ],
       [
-        6,
+        4,
         4
       ],
       [
-        5,
+        4,
         5
       ],
       [
@@ -363,255 +232,405 @@ const DATA = {
         6
       ],
       [
-        3,
+        4,
         7
       ],
       [
-        2,
+        4,
         8
       ],
       [
-        1,
+        4,
+        9
+      ],
+      [
+        4,
+        10
+      ]
+    ],
+    "KOMUNIKASI": [
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        13
+      ]
+    ],
+    "KONTRIBUSI": [
+      [
+        14,
+        3
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        5,
+        12
+      ]
+    ],
+    "INTEGRITAS": [
+      [
+        12,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        3,
+        12
+      ]
+    ],
+    "KOLABORASI": [
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        13,
         9
       ]
     ],
     "OWNERSHIP": [
       [
-        4,
-        13
+        1,
+        5
       ],
       [
-        5,
-        13
+        1,
+        6
       ],
       [
-        6,
-        13
+        1,
+        7
       ],
       [
-        7,
-        13
+        1,
+        8
       ],
       [
-        8,
-        13
+        1,
+        9
       ],
       [
-        9,
-        13
+        1,
+        10
       ],
       [
-        10,
-        13
+        1,
+        11
       ],
       [
-        11,
-        13
+        1,
+        12
       ],
       [
-        12,
+        1,
         13
       ]
     ],
     "MANUNGGAL": [
       [
-        11,
-        12
+        0,
+        1
       ],
       [
-        11,
-        11
+        0,
+        2
       ],
       [
-        11,
-        10
+        0,
+        3
       ],
       [
-        11,
-        9
+        0,
+        4
       ],
       [
-        11,
-        8
-      ],
-      [
-        11,
-        7
-      ],
-      [
-        11,
-        6
-      ],
-      [
-        11,
+        0,
         5
       ],
       [
-        11,
-        4
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
       ]
     ],
     "INISIATIF": [
       [
-        1,
-        11
+        6,
+        0
       ],
       [
-        1,
-        10
+        7,
+        1
       ],
       [
-        1,
-        9
+        8,
+        2
       ],
       [
-        1,
-        8
+        9,
+        3
       ],
       [
-        1,
-        7
-      ],
-      [
-        1,
-        6
-      ],
-      [
-        1,
-        5
-      ],
-      [
-        1,
+        10,
         4
       ],
       [
-        1,
-        3
-      ]
-    ],
-    "PURPOSE": [
-      [
-        4,
-        9
+        11,
+        5
       ],
       [
-        4,
-        10
+        12,
+        6
       ],
       [
-        4,
-        11
+        13,
+        7
       ],
       [
-        4,
-        12
-      ],
-      [
-        4,
-        13
-      ],
-      [
-        4,
-        14
-      ],
-      [
-        4,
-        15
+        14,
+        8
       ]
     ],
     "BERSAMA": [
       [
-        1,
-        14
-      ],
-      [
-        2,
-        14
-      ],
-      [
-        3,
-        14
-      ],
-      [
-        4,
-        14
-      ],
-      [
-        5,
-        14
-      ],
-      [
-        6,
-        14
-      ],
-      [
         7,
-        14
-      ]
-    ],
-    "PERCAYA": [
+        0
+      ],
       [
-        13,
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
         0
       ],
       [
         12,
-        1
+        0
       ],
       [
-        11,
-        2
-      ],
-      [
-        10,
-        3
-      ],
-      [
-        9,
-        4
-      ],
-      [
-        8,
-        5
-      ],
-      [
-        7,
-        6
+        13,
+        0
       ]
     ],
-    "SELARAS": [
-      [
-        15,
-        6
-      ],
+    "PURPOSE": [
       [
         14,
         5
       ],
       [
         13,
-        4
+        6
       ],
       [
         12,
-        3
+        7
       ],
       [
         11,
-        2
+        8
       ],
       [
         10,
-        1
+        9
       ],
       [
         9,
-        0
+        10
+      ],
+      [
+        8,
+        11
+      ]
+    ],
+    "ADAPTIF": [
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        12,
+        12
       ]
     ],
     "SINERGI": [
       [
-        6,
+        5,
+        8
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
         6
       ],
       [
@@ -619,33 +638,21 @@ const DATA = {
         5
       ],
       [
-        4,
+        5,
         4
       ],
       [
-        3,
+        5,
         3
       ],
       [
-        2,
+        5,
         2
-      ],
-      [
-        1,
-        1
-      ],
-      [
-        0,
-        0
       ]
     ],
     "GROWTH": [
       [
         2,
-        1
-      ],
-      [
-        2,
         2
       ],
       [
@@ -663,151 +670,152 @@ const DATA = {
       [
         2,
         6
+      ],
+      [
+        2,
+        7
       ]
     ],
     "TUJUAN": [
       [
-        6,
-        8
-      ],
-      [
-        6,
-        9
-      ],
-      [
-        6,
-        10
-      ],
-      [
-        6,
-        11
-      ],
-      [
-        6,
-        12
-      ],
-      [
-        6,
-        13
-      ]
-    ],
-    "PEDULI": [
-      [
-        14,
-        6
-      ],
-      [
-        14,
-        5
-      ],
-      [
-        14,
-        4
-      ],
-      [
-        14,
+        3,
         3
       ],
       [
-        14,
-        2
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "TARGET": [
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        1
       ],
       [
         14,
         1
       ]
     ],
-    "TARGET": [
-      [
-        8,
-        3
-      ],
+    "TUMBUH": [
       [
         9,
-        4
+        2
       ],
       [
         10,
-        5
+        2
       ],
       [
         11,
-        6
+        2
       ],
       [
         12,
-        7
+        2
       ],
       [
         13,
-        8
-      ]
-    ],
-    "TUMBUH": [
-      [
-        15,
-        8
+        2
       ],
       [
-        15,
-        9
-      ],
-      [
-        15,
-        10
-      ],
-      [
-        15,
-        11
-      ],
-      [
-        15,
-        12
-      ],
-      [
-        15,
-        13
+        14,
+        2
       ]
     ],
     "TRUST": [
       [
-        8,
-        14
+        2,
+        8
       ],
       [
-        8,
-        13
+        2,
+        9
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        2,
+        12
+      ]
+    ],
+    "FOKUS": [
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    "TEAM": [
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
       ],
       [
         8,
         12
       ],
       [
-        8,
-        11
-      ],
-      [
-        8,
-        10
-      ]
-    ],
-    "TEAM": [
-      [
-        5,
-        15
-      ],
-      [
-        4,
-        15
-      ],
-      [
-        3,
-        15
-      ],
-      [
-        2,
-        15
+        9,
+        12
       ]
     ]
-  }
+  },
+  "boardVersion": "v4.4-15x15"
 };
